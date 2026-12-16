@@ -1,0 +1,26 @@
+# Local configuration — never commit real credentials
+config.php
+.env
+
+# Dependencies / build output
+vendor/
+node_modules/
+
+# Logs and runtime files
+*.log
+storage/
+
+# OS / editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*~
+
+# Test / coverage output
+coverage/
+.phpunit.result.cache
+
+# Local preview / demo tooling (never deployed)
+preview/
